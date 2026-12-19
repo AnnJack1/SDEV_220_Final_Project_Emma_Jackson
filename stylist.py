@@ -18,12 +18,3 @@ stylists = [
     Stylist("Conan", "Gray", ["Haircut", "Styling"]),
 ]
 
-
-
-
-
-
-
-# find a way to see if as stylist is available for a certain date and time.
-# 
-#  

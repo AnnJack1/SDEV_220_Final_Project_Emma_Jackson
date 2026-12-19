@@ -20,7 +20,7 @@ Honeybliss Salon is a user-friednly salon management applixation designed to hel
 4. On the left panel, locate and open README.md to view the project intstructions
 5. Open the terminal by selecting terminal then new terminal
 6. Create a virtual environment: python -m venv .venv
-7. Activate virtual environment: python -m venv. venv
+7. Activate virtual environment: .\.venv/Scripts/activate
 8. Install pillow, you will loose information without it: python -m pip install Pillow
 
 
