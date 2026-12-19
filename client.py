@@ -35,3 +35,11 @@ def view_clients(clients):
         print(f"{client.last_name}, {client.first_name}: {client.phone_number}, {client.email}")
 
 
+# registred client list
+clients = [
+    Client("Marty", "Spawn", "123-456-7890", "marty.sp@example.com"),
+    Client("Alex", "Smith", "987-654-3210", "alex.smith@example.com"),
+    Client("Justin", "Davis", "555-123-4567", "justin.davis@example.com"),
+    Client("Emily", "Johnson", "555-987-6543", "emily.johnson@example.com"),
+    Client("Chris", "Brown", "555-456-7890", "chris.brown@example.com"),
+]

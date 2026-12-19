@@ -8,8 +8,19 @@ class Stylist:
 
 
 # need to create a list of stylists that can be added to and viewed when needed. 
-#since i am going for a high end feel i want to list their specialties as well as their scheudle availabitlies
-stylist1 = Stylist("Maggie", "Sloan", ["Haircut", ""])
+stylists = [
+    Stylist("Maggie", "Sloan", ["Haircut", "styling"]),
+    Stylist("Emma", "Rose", ["Coloring", "Treatments"]),
+    Stylist("Sophia", "Lee", ["Styling", "Treatments"]),
+    Stylist("Olivia", "Martinez", ["Haircut", "Coloring"]),
+    Stylist("Liam", "Johnson", ["Haircut", "Styling"]),
+    Stylist("Robin", "Williams", ["Coloring", "Treatments"]),
+    Stylist("Conan", "Gray", ["Haircut", "Styling"]),
+]
+
+
+
+
 
 
 
